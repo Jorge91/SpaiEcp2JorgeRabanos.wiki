@@ -1,3 +1,9 @@
 # ECP2 Wiki!
 
-[[Users|User]] 
+### Tareas por clase:
+
+* [[User|User]] 
+* [[DecimalCollection|DecimalCollection]] 
+* [[Fraction|Fraction]] 
+* [[Point|Point]] 
+
