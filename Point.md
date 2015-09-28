@@ -9,7 +9,7 @@ Crear un método que calcule la distancia entre dos puntos.
 
 ### Mejora02 : Setters de clase
 
-Crear dos métodos, setX y setY, que permitan cambiar los atributos x e y de un objeto Point.
+Crear dos métodos, _setX_ y _setY_, que permitan cambiar los atributos x e y de un objeto Point.
 * Recibe: dos objetos Point
 * Devuelve: nada
 <br/>Se deben llamar: punto1.setX(3.0)
