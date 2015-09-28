@@ -1,3 +1,3 @@
 # ECP2 Wiki!
 
-[[Users|Users]] 
+[[Users|User]] 
