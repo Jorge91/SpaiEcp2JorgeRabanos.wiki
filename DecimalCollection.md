@@ -14,4 +14,4 @@ Crear un método que devuelva el menor elemento de una lista DecimalCollection.
 Crear un método que calcule la media de todos los elementos de una lista DecimalCollection
 * Recibe: nada
 * Devuelve: un double
-<br/>Se deben llamar: Se debe llamar de la manera: media.menor()
+<br/>Se debe llamar de la manera: media.menor()
