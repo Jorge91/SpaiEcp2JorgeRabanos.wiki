@@ -1,1 +1,3 @@
-Welcome to the SpaiEcp2JorgeRabanos wiki!
+# ECP2 Wiki!
+
+[[Users|Users]] 
