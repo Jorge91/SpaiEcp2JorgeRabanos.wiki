@@ -7,3 +7,6 @@
 * [[DecimalCollection|DecimalCollection]] 
 * [[Fraction|Fraction]] 
 
+___
+
+[Travis CI](https://travis-ci.org/Jorge91/SpaiEcp2JorgeRabanos)
