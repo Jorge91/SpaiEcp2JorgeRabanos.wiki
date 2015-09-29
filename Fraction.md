@@ -6,6 +6,7 @@ Crear un método _isEquivalente_ que compare dos fracciones para saber si son o 
 * Recibe: un objeto Fraction
 * Devuelve: un Booleano
 <br/>Se debe llamar de la manera: fraction1.isEquivalente(fraction2)
+<br/>Tests!
 
 ### Mejora08 : Comparar fracciones
 
