@@ -2,8 +2,8 @@
 
 ### Tareas por clase:
 
+* [[Point|Point]] 
 * [[User|User]] 
 * [[DecimalCollection|DecimalCollection]] 
 * [[Fraction|Fraction]] 
-* [[Point|Point]] 
 
