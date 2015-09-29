@@ -13,6 +13,7 @@ Crear un método _isMayor_ que compara dos fracciones y devuelve true si la prim
 * Recibe: un objeto Fraction
 * Devuelve: un Booleano
 <br/>Se debe llamar de la manera: fraction1.isMayor(fraction2)
+<br/>Tests!
 
 
 ### Mejora09 : fracción propia
@@ -21,3 +22,4 @@ Crear un método _isPropia_ que calcule si la fracción es propia (_Las fraccion
 * Recibe: nada
 * Devuelve: un booleano
 <br/>Se debe llamar: Se debe llamar de la manera: fraction1.isPropia()
+<br/>Tests!
