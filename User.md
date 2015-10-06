@@ -1,6 +1,6 @@
 ## Mejoras clase User
 
-### Mejora03 : Distancia entre dos puntos
+### Mejora03 : Mayúsuclas
 
 Crear un método que presente el nombre y el apellido en mayúsculas.
 * Recibe: nada
